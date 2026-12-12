@@ -16,7 +16,7 @@ I build and run the systems that move goods across borders: customs transit, dec
 - **Security.** Reviews with evidence, least-privilege access, encryption of personal data by default.
 - **Teaching.** A computer-science school that turns out engineers who can ship in their first week.
 
-Most of this work is in private repositories under NDA. The [case studies](https://nikasportfolio.com/#work) describe the problems, constraints and decisions instead.
+Most of this work is in private repositories under NDA. The products I can show are on [nikasportfolio.com](https://nikasportfolio.com/#projects).
 
 #### Experience
 
@@ -28,6 +28,9 @@ Most of this work is in private repositories under NDA. The [case studies](https
 | Dean of the School of Computer Science | Kutaisi International University | 2024 – |
 | Python & Odoo Developer | JSC MFO Swiss Capital | 2024 |
 | Full-Stack Developer | Elephant Fishing GmbH | 2022 – |
+| Freelance Software Engineer | Independent | 2017 – |
+| Software Tester & IT Support | Solutions2Share Georgia | 2022 – 2023 |
+| Retail Merchandise Manager | Samsung Electronics Georgia | 2019 – 2022 |
 
 #### Tools I use
 
