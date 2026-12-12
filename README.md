@@ -4,7 +4,7 @@
 
 <h1>🤘🏻 Hey, I'm Nika Gagua 🤘🏻</h1>
 
-<h3>Chief Technology Officer @ WWSG &nbsp;·&nbsp; Software & DevOps Architect &nbsp;·&nbsp; CS Department Head &nbsp;🚀</h3>
+<h3>Chief Technology Officer @ WWSG &nbsp;·&nbsp; Software & DevOps Architect &nbsp;·&nbsp; Dean of CS @ KIU &nbsp;🚀</h3>
 
 <p><i>Transforming complex ideas into elegant, scalable systems —<br>
 architecting infrastructure that ships itself and teams that grow together.</i></p>
@@ -34,7 +34,7 @@ architecting infrastructure that ships itself and teams that grow together.</i><
 <td align="center" width="50%">
 
 ### 👨‍💼 Who I Am
-**Chief Technology Officer** at Worldwide Solution Geo, leading the technology strategy, architecture, security and teams of an NCTS customs-transit platform, and **CS Department Head** at Kutaisi International University.
+**Chief Technology Officer** at Worldwide Solution Geo, leading the technology strategy, architecture, security and teams of an NCTS customs-transit platform, and **Dean of the School of Computer Science** at Kutaisi International University.
 
 </td>
 <td align="center" width="50%">
@@ -57,7 +57,7 @@ architecting infrastructure that ships itself and teams that grow together.</i><
 </tr>
 <tr>
 <td align="center"><b>🏗️ Sr. Software Architect</b><br>Distributed systems, microservices, DDD, REST & GraphQL API design, enterprise integration<br><sub><i>Newvision University</i></sub></td>
-<td align="center"><b>🎓 CS Department Head</b><br>Curriculum modernization, faculty leadership, bridging academia & industry<br><sub><i>Kutaisi International University</i></sub></td>
+<td align="center"><b>🎓 Dean, School of Computer Science</b><br>Curriculum modernization, faculty leadership, bridging academia & industry<br><sub><i>Kutaisi International University</i></sub></td>
 </tr>
 <tr>
 <td align="center"><b>💼 Fintech & SaaS</b><br>Enterprise solutions with Python & Django — Swiss Capital, Elephant Fishing GmbH</td>
