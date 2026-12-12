@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+  <img src="banner-light.svg" width="840" alt="Nika Gagua, Chief Technology Officer at Worldwide Solution Geo and Dean of the School of Computer Science at Kutaisi International University">
+</picture>
+
 ### Nika Gagua
 
 **Chief Technology Officer**, Worldwide Solution Geo
@@ -23,7 +28,7 @@ Most of this work is in private repositories under NDA. The products I can show 
 | Role | Organization | Years |
 |---|---|---|
 | Chief Technology Officer | Worldwide Solution Geo | 2026 – |
-| Head of IT · Senior DevOps Architect | Steel International Trading Company | 2025 – |
+| Senior DevOps Architect | Worldwide Solution Geo | 2025 – 2026 |
 | Senior Software Architect | Newvision University | 2026 – |
 | Dean of the School of Computer Science | Kutaisi International University | 2024 – |
 | Python & Odoo Developer | JSC MFO Swiss Capital | 2024 |
