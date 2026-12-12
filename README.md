@@ -4,7 +4,7 @@
 
 <h1>🤘🏻 Hey, I'm Nika Gagua 🤘🏻</h1>
 
-<h3>Sr. Software Architect &nbsp;·&nbsp; Sr. DevOps Architect &nbsp;·&nbsp; CS Department Head &nbsp;🚀</h3>
+<h3>Chief Technology Officer @ WWSG &nbsp;·&nbsp; Software & DevOps Architect &nbsp;·&nbsp; CS Department Head &nbsp;🚀</h3>
 
 <p><i>Transforming complex ideas into elegant, scalable systems —<br>
 architecting infrastructure that ships itself and teams that grow together.</i></p>
@@ -34,7 +34,7 @@ architecting infrastructure that ships itself and teams that grow together.</i><
 <td align="center" width="50%">
 
 ### 👨‍💼 Who I Am
-**Senior Software Architect · Senior DevOps Architect** and **CS Department Head** — combining deep technical expertise with academic leadership to build systems that scale and teams that thrive.
+**Chief Technology Officer** at Worldwide Solution Geo, leading the technology strategy, architecture, security and teams of an NCTS customs-transit platform, and **CS Department Head** at Kutaisi International University.
 
 </td>
 <td align="center" width="50%">
@@ -52,16 +52,16 @@ architecting infrastructure that ships itself and teams that grow together.</i><
 
 <table>
 <tr>
-<td align="center"><b>🏗️ Sr. Software Architect</b><br>Distributed systems, microservices, DDD, REST & GraphQL API design, enterprise integration<br><sub><i>Newvision University</i></sub></td>
-<td align="center"><b>☁️ Sr. DevOps Architect</b><br>Cloud-native infra, GitOps, IaC, AI-powered CI/CD, SRE & observability<br><sub><i>Steel International Trading</i></sub></td>
+<td align="center"><b>🧭 Chief Technology Officer</b><br>Technology strategy, NCTS transit platform, T1/T2 declaration automation, security & compliance, team leadership<br><sub><i>Worldwide Solution Geo · Dec 2026 – present</i></sub></td>
+<td align="center"><b>☁️ Head of IT · Sr. DevOps Architect</b><br>Django/DRF transit portal, AWS ECS & RDS, Terraform, Hetzner disaster recovery, CI/CD<br><sub><i>Steel International Trading Company · 2025 – present</i></sub></td>
 </tr>
 <tr>
-<td align="center"><b>🤖 AI-Augmented DevOps</b><br>LLM-integrated pipelines, auto-remediation, MLOps, intelligent automation</td>
+<td align="center"><b>🏗️ Sr. Software Architect</b><br>Distributed systems, microservices, DDD, REST & GraphQL API design, enterprise integration<br><sub><i>Newvision University</i></sub></td>
 <td align="center"><b>🎓 CS Department Head</b><br>Curriculum modernization, faculty leadership, bridging academia & industry<br><sub><i>Kutaisi International University</i></sub></td>
 </tr>
 <tr>
 <td align="center"><b>💼 Fintech & SaaS</b><br>Enterprise solutions with Python & Django — Swiss Capital, Elephant Fishing GmbH</td>
-<td align="center"><b>📱 Samsung Electronics</b><br>UX strategy & UI development at enterprise scale</td>
+<td align="center"><b>📱 Samsung Electronics Georgia</b><br>Retail merchandise management, reporting & training</td>
 </tr>
 </table>
 
@@ -76,9 +76,9 @@ architecting infrastructure that ships itself and teams that grow together.</i><
 <table>
 <tr>
 <td align="center" width="20%">
-🏗️<br>
-<b>System Design</b><br>
-<sub>Distributed systems, DDD, CQRS & event-driven architecture</sub>
+🧭<br>
+<b>Technology Leadership</b><br>
+<sub>Strategy, roadmaps, engineering standards & growing dev/DevOps teams</sub>
 </td>
 <td align="center" width="20%">
 ☁️<br>
