@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="252" viewBox="0 0 840 252" role="img" aria-label="What I work on: customs transit platform (NCTS) for T1/T2 declarations, billing and payments on AWS and Hetzner; reliability and disaster recovery; security reviews and least-privilege access; teaching at a computer-science school.">
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+    .box{fill:#111827;stroke:#1f2937;stroke-width:1}
+    .bar{fill:#3fb47f;transform-box:fill-box;transform-origin:top;transform:scaleY(0);animation:grow .7s cubic-bezier(.2,.7,.2,1) forwards}
+    .card{opacity:0;animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards}
+    .title{font-size:16px;font-weight:700;fill:#ffffff}
+    .body{font-size:13.5px;fill:#d1d5db}
+    .icon{fill:none;stroke:#3fb47f;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:80;stroke-dashoffset:80;animation:draw 1s ease-out forwards}
+    @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+    @keyframes grow{to{transform:scaleY(1)}}
+    @keyframes draw{to{stroke-dashoffset:0}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}.card{opacity:1}.bar{transform:none}.icon{stroke-dashoffset:0}}
+  </style>
+  <g class="card" style="animation-delay:0.15s" transform="translate(0,0)">
+    <clipPath id="c0"><rect width="412" height="120" rx="12"/></clipPath>
+    <rect width="412" height="120" rx="12" class="box"/>
+    <rect class="bar" clip-path="url(#c0)" style="animation-delay:0.50s" x="0" y="0" width="4" height="120"/>
+    <g transform="translate(24,20)"><path class="icon" style="animation-delay:0.45s" d="M0,8 h16 M10,2 l6,6 -6,6"/></g>
+    <text class="title" x="52" y="33">Customs transit (NCTS)</text>
+    <text class="body" x="24" y="62"><tspan x="24" dy="0">T1/T2 declarations, billing and payments</tspan><tspan x="24" dy="18">for two brands from one codebase,</tspan><tspan x="24" dy="18">on AWS and Hetzner.</tspan></text>
+  </g><g class="card" style="animation-delay:0.33s" transform="translate(428,0)">
+    <clipPath id="c1"><rect width="412" height="120" rx="12"/></clipPath>
+    <rect width="412" height="120" rx="12" class="box"/>
+    <rect class="bar" clip-path="url(#c1)" style="animation-delay:0.68s" x="0" y="0" width="4" height="120"/>
+    <g transform="translate(24,20)"><path class="icon" style="animation-delay:0.63s" d="M8,0 a8,8 0 1,0 0.01,0 M8,4 v4 l3,2"/></g>
+    <text class="title" x="52" y="33">Reliability</text>
+    <text class="body" x="24" y="62"><tspan x="24" dy="0">Disaster recovery across clouds,</tspan><tspan x="24" dy="18">database upgrades without surprises,</tspan><tspan x="24" dy="18">release flows with QA gates.</tspan></text>
+  </g><g class="card" style="animation-delay:0.51s" transform="translate(0,132)">
+    <clipPath id="c2"><rect width="412" height="120" rx="12"/></clipPath>
+    <rect width="412" height="120" rx="12" class="box"/>
+    <rect class="bar" clip-path="url(#c2)" style="animation-delay:0.86s" x="0" y="0" width="4" height="120"/>
+    <g transform="translate(24,20)"><path class="icon" style="animation-delay:0.81s" d="M8,0 l7,3 v5 c0,4 -3,7 -7,8 c-4,-1 -7,-4 -7,-8 v-5 z"/></g>
+    <text class="title" x="52" y="33">Security</text>
+    <text class="body" x="24" y="62"><tspan x="24" dy="0">Reviews with evidence,</tspan><tspan x="24" dy="18">least-privilege access, personal</tspan><tspan x="24" dy="18">data encrypted by default.</tspan></text>
+  </g><g class="card" style="animation-delay:0.69s" transform="translate(428,132)">
+    <clipPath id="c3"><rect width="412" height="120" rx="12"/></clipPath>
+    <rect width="412" height="120" rx="12" class="box"/>
+    <rect class="bar" clip-path="url(#c3)" style="animation-delay:1.04s" x="0" y="0" width="4" height="120"/>
+    <g transform="translate(24,20)"><path class="icon" style="animation-delay:0.99s" d="M0,5 l8,-4 8,4 -8,4 z M3,7 v4 c3,2 7,2 10,0 v-4"/></g>
+    <text class="title" x="52" y="33">Teaching</text>
+    <text class="body" x="24" y="62"><tspan x="24" dy="0">A computer-science school that</tspan><tspan x="24" dy="18">turns out engineers who can ship</tspan><tspan x="24" dy="18">in their first week.</tspan></text>
+  </g>
+</svg>
