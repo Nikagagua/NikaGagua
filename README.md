@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+  <img src="banner-light.svg" width="840" alt="Nika Gagua, Chief Technology Officer at Worldwide Solution Geo and Dean of the School of Computer Science at Kutaisi International University">
+</picture>
+
 ### Nika Gagua
 
 **Chief Technology Officer**, Worldwide Solution Geo
