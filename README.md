@@ -4,9 +4,9 @@
 
 <h1>🤘🏻 Hey, I'm Nika Gagua 🤘🏻</h1>
 
-<h3>Chief Technology Officer @ WWSG &nbsp;·&nbsp; Software & DevOps Architect &nbsp;·&nbsp; Dean of CS @ KIU &nbsp;🚀</h3>
+<img src="./profile/header.svg" alt="This is the way. Technology is supposed to benefit people, not the other way around." width="880">
 
-<img src="./profile/typing.svg" alt="Building customs-transit software (NCTS) · Architecting cloud platforms on AWS & Hetzner · Teaching the next generation of engineers · Shipping products: CertMint · nstats · KIU Events" width="640">
+<p><b>Software &amp; DevOps Architect</b><br>CTO at Worldwide Solution Geo &nbsp;·&nbsp; Dean of Computer Science at KIU</p>
 
 <p><i>Transforming complex ideas into elegant, scalable systems —<br>
 architecting infrastructure that ships itself and teams that grow together.</i></p>

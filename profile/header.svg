@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" role="img" aria-label="This is the way. Technology is supposed to benefit people, not the other way around.">
+<rect width="880" height="220" rx="12" fill="#111827"/>
+<text x="820" y="100" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="700" fill="#ffffff">This is the way<tspan fill="#3fb47f">.</tspan></text>
+<rect x="736" y="118" width="84" height="4" rx="2" fill="#3fb47f"/>
+<text x="820" y="156" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-style="italic" fill="#9ca3af">Technology is supposed to benefit people,</text>
+<text x="820" y="182" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-style="italic" fill="#9ca3af">not the other way around.</text>
+</svg>
