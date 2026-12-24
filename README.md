@@ -57,7 +57,7 @@ architecting infrastructure that ships itself and teams that grow together.</i><
 </tr>
 <tr>
 <td align="center"><b>🏗️ Sr. Software Architect</b><br>Distributed systems, microservices, DDD, REST & GraphQL API design, enterprise integration<br><sub><i>Newvision University · 2026 – present</i></sub></td>
-<td align="center"><b>🎓 Dean, School of Computer Science</b><br>Curriculum modernization, faculty leadership, bridging academia & industry<br><sub><i>Kutaisi International University · 2024 – present</i></sub></td>
+<td align="center"><b>🎓 Dean, School of Computer Science</b><br>Curriculum modernization, faculty leadership, Georgian and international accreditation of CS programs<br><sub><i>Kutaisi International University · 2024 – present</i></sub></td>
 </tr>
 <tr>
 <td align="center"><b>💼 Fintech & SaaS</b><br>Enterprise solutions with Python & Django — Swiss Capital, Elephant Fishing GmbH</td>
